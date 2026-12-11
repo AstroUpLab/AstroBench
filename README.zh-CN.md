@@ -132,6 +132,17 @@ astrobench report plan.json results.json --output report.json
 
 [Objaverse](https://objaverse.allenai.org/) · [NASA Astrobee ISS assets](https://github.com/nasa/astrobee_media/tree/master/astrobee_iss) · [Space Robotics Bench](https://arxiv.org/abs/2509.23328)
 
+## 🌐 Astroup Lab（向上跃升）开源生态
+
+欢迎浏览我们在 **太空具身智能、在轨操控与 AI 航天器总体设计** 方向的完整开源矩阵（[astroup.com](https://astroup.com)）：
+
+| 项目 | 方向 | 核心亮点与论文 | Stars |
+| :--- | :--- | :--- | :---: |
+| **[AstroBench](https://github.com/AstroUpLab/AstroBench)** *(当前仓库)* | 空间操作基准 | 失重自由漂浮捕获与舱内操作基准（8,414 个物体、5 大舱段、MELFI & RRM 工位；[arXiv:2610.31064](https://arxiv.org/abs/2610.31064)） | [![Stars](https://img.shields.io/github/stars/AstroUpLab/AstroBench?style=flat-square)](https://github.com/AstroUpLab/AstroBench) |
+| **[CoMo-WM](https://github.com/AstroUpLab/CoMo-WM)** | 动量守恒世界模型与操控 | $SE(3)\times\mathfrak{se}(3)^*$ 守恒结构混合世界模型、无标签 IC-CLS 惯量辨识与 $>1\,\text{kHz}$ `CoMo-GJM` 控制器（[arXiv:2612.14830](https://arxiv.org/abs/2612.14830)） | [![Stars](https://img.shields.io/github/stars/AstroUpLab/CoMo-WM?style=flat-square)](https://github.com/AstroUpLab/CoMo-WM) |
+| **[SatDesign Studio](https://github.com/AstroUpLab/dsh-satdesign-studio)** | 小卫星总体概念设计 | 零第三方依赖 Python + 60 FPS WebGL Phase 0/A 卫星设计工作台与 `dsh` 插件（MDO、16×16 热控 CAE、8K 地球、STEP/STL） | [![Stars](https://img.shields.io/github/stars/AstroUpLab/dsh-satdesign-studio?style=flat-square)](https://github.com/AstroUpLab/dsh-satdesign-studio) |
+| **[SatDesign-Bench](https://github.com/AstroUpLab/satdesign-bench)** | AI4S 航天器设计评测 | 覆盖 77 颗真实在轨卫星的开源 4 层（`L1–L4`）航天器总体设计与 AI4S 智能体评测基准 | [![Stars](https://img.shields.io/github/stars/AstroUpLab/satdesign-bench?style=flat-square)](https://github.com/AstroUpLab/satdesign-bench) |
+
 ## 📚 引用
 
 如果您在研究中使用 AstroBench，请引用我们的论文：
